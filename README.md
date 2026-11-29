@@ -4,6 +4,8 @@
 
 二进制名 `trops`，零依赖、单个 Go 文件产出、15ms 级启动开销。
 
+> 为什么需要 trae-ops、为什么不用 context-mode MCP？见 **[为什么需要 trae-ops](docs/WHY.md)**。
+
 ```
 trops install [--mode observe]             一键写入 hooks.json（--global 写全局）
 trops hook [--mode enforce|observe|off]    从 stdin 读 hook JSON，返回决策（fail-open）
