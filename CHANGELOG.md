@@ -22,6 +22,10 @@
 - `skip.jsonl` 归因，`suspected-gap` 出现即警告。
 - `observe` / `enforce` / `off` 三档，默认 observe 灰度。
 
+### 修复
+
+- 兼容 macOS BSD `wc -l` 的前导空格：截断标记不再输出 `原始      300 行`。
+
 ### 测试
 
 - 单元测试覆盖规则匹配、hook 决策、安装合并、账本统计。
