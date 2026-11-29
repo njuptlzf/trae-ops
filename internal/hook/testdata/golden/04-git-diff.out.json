@@ -1,0 +1,1 @@
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","updatedInput":{"command":"set -o pipefail; { git diff; } 2\u003e\u00261 | awk -v n=300 'NR\u003c=n{print} END{if(NR\u003en) printf \"[trops] 已截断：原始 %d 行\\n\", NR}'"}}}

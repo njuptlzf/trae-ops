@@ -1,0 +1,1 @@
+{"hookSpecificOutput":{"additionalContext":"[trops] app.pb.go 约 78 KB，已只读前 200 行；要其它片段请用 offset/limit 或 Grep。","hookEventName":"PreToolUse","updatedInput":{"file_path":"{{DIR}}/app.pb.go","limit":200,"offset":0}}}

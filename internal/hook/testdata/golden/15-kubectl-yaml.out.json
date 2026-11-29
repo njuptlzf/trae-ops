@@ -1,0 +1,1 @@
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","updatedInput":{"command":"set -o pipefail; { kubectl get pods -A -o yaml; } 2\u003e\u00261 | awk -v max=12000 '{ if (b \u003c max) { print; b += length($0) + 1 } } END{ if (b \u003e= max) printf \"[trops] 已截断：超过 %d 字节\\n\", max }'"}}}

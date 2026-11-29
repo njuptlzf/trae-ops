@@ -1,0 +1,7 @@
+{
+  "session_id": "s1",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "RunCommand",
+  "tool_use_id": "u14",
+  "tool_input": { "command": "ls -R internal" }
+}

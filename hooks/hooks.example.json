@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(RunCommand|Read|Grep)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "<ABSOLUTE_PATH_TO_TROPS> hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "<ABSOLUTE_PATH_TO_TROPS> hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
