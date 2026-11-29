@@ -189,7 +189,7 @@ func wrapOut(cmd, mode string, n int) string {
 	default: // tail-lines
 		// 子 shell 隔离，保证命令里的 exit 不会跳过失败判定。
 		return fmt.Sprintf(
-			`t=$(mktemp); ( %s ) >"$t" 2>&1; r=$?; if [ "$r" -ne 0 ]; then cat "$t"; printf '[trops] 失败输出未压缩\n'; else tail -n %d "$t"; c=$(wc -l <"$t"); if [ "$c" -gt %d ]; then printf '[trops] 已截断：原始 %%s 行\n' "$c"; fi; fi; rm -f "$t"; exit $r`,
+			`t=$(mktemp); ( %s ) >"$t" 2>&1; r=$?; if [ "$r" -ne 0 ]; then cat "$t"; printf '[trops] 失败输出未压缩\n'; else tail -n %d "$t"; c=$(wc -l <"$t" | tr -d '[:space:]'); if [ "$c" -gt %d ]; then printf '[trops] 已截断：原始 %%s 行\n' "$c"; fi; fi; rm -f "$t"; exit $r`,
 			cmd, n, n)
 	}
 }
